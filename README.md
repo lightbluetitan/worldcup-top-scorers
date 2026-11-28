@@ -1,5 +1,7 @@
 # World Cup Top Scorers: A Curated Dataset of Leading Goalscorers by Edition (1930-2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24617269.svg)](https://doi.org/10.5281/zenodo.24617269)
+
 ## Description
 
 This **curated dataset** provides a structured and verified reference of **32 records** covering leading goalscorers by FIFA World Cup edition from **1930 to 2026** (`WC_1930` to `WC_2026` across **23 editions**), including edition identifier, tournament year, host country or co-hosting countries, top goalscorer name, national team, and goals scored in the edition. Official FIFA records serve as the primary reference, supplemented by secondary football statistics sources, with English variable names and standardized values.
