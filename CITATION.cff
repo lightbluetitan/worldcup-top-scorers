@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+authors:
+  - family-names: "Caceres Rossi"
+    given-names: "Renzo"
+    orcid: "https://orcid.org/0009-0005-0744-854X"
+title: "World Cup Top Scorers: A Curated Dataset of Leading Goalscorers by Edition (1930-2026)"
+type: dataset
+version: 1.0.0
+date-released: 2026-11-27
+url: "https://github.com/lightbluetitan/worldcup-top-scorers"
+repository-code: "https://github.com/lightbluetitan/worldcup-top-scorers"
+abstract: "A curated dataset of 32 records covering leading goalscorers by FIFA World Cup edition from 1930 to 2026, including edition identifier, tournament year, host country or co-hosting countries, top goalscorer name, national team, and goals scored in the edition. Official FIFA records serve as the primary reference, supplemented by secondary football statistics sources, with English variable names and standardized values."
+keywords:
+  - FIFA World Cup
+  - top scorers
+  - leading goalscorers
+  - football
+  - soccer
+  - national teams
+  - World Cup editions
+  - dataset
+license: CC-BY-4.0

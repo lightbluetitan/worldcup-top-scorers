@@ -1,0 +1,7 @@
+variable_name,data_type,description,example
+edition_id,Character,Alphanumeric identifier for each FIFA World Cup tournament edition (Format: WC_1930 to WC_2026).,WC_1930
+world_cup_year,Integer,Calendar year in which the FIFA World Cup tournament edition took place.,1930
+host_country,Character,Country or co-hosting countries that hosted the FIFA World Cup edition in English.,Uruguay
+top_scorer_name,Character,Full or commonly recognized name of the player who finished as top goalscorer (or tied for top goalscorer) in the tournament edition.,Guillermo Stábile
+national_team,Character,National football team represented by the top goalscorer during that FIFA World Cup edition in English.,Argentina
+goals_in_edition,Integer,Total number of goals scored by the leading goalscorer during that specific FIFA World Cup edition.,8

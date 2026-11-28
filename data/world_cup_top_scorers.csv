@@ -1,0 +1,33 @@
+edition_id,world_cup_year,host_country,top_scorer_name,national_team,goals_in_edition
+WC_1930,1930,Uruguay,Guillermo Stábile,Argentina,8
+WC_1934,1934,Italy,Oldřich Nejedlý,Czechoslovakia,5
+WC_1938,1938,France,Leônidas da Silva,Brazil,7
+WC_1950,1950,Brazil,Ademir de Menezes,Brazil,9
+WC_1954,1954,Switzerland,Sándor Kocsis,Hungary,11
+WC_1958,1958,Sweden,Just Fontaine,France,13
+WC_1962,1962,Chile,Mané Garrincha,Brazil,4
+WC_1962,1962,Chile,Valentin Ivanov,Soviet Union,4
+WC_1962,1962,Chile,Leonel Sánchez,Chile,4
+WC_1962,1962,Chile,Flórián Albert,Hungary,4
+WC_1962,1962,Chile,Vavá,Brazil,4
+WC_1962,1962,Chile,Dražan Jerković,Yugoslavia,4
+WC_1966,1966,England,Eusébio,Portugal,9
+WC_1970,1970,Mexico,Gerd Müller,West Germany,10
+WC_1974,1974,West Germany,Grzegorz Lato,Poland,7
+WC_1978,1978,Argentina,Mario Kempes,Argentina,6
+WC_1982,1982,Spain,Paolo Rossi,Italy,6
+WC_1986,1986,Mexico,Gary Lineker,England,6
+WC_1990,1990,Italy,Salvatore Schillaci,Italy,6
+WC_1994,1994,United States,Oleg Salenko,Russia,6
+WC_1994,1994,United States,Hristo Stoichkov,Bulgaria,6
+WC_1998,1998,France,Davor Šuker,Croatia,6
+WC_2002,2002,South Korea - Japan,Ronaldo,Brazil,8
+WC_2006,2006,Germany,Miroslav Klose,Germany,5
+WC_2010,2010,South Africa,Thomas Müller,Germany,5
+WC_2010,2010,South Africa,Diego Forlán,Uruguay,5
+WC_2010,2010,South Africa,Wesley Sneijder,Netherlands,5
+WC_2010,2010,South Africa,David Villa,Spain,5
+WC_2014,2014,Brazil,James Rodríguez,Colombia,6
+WC_2018,2018,Russia,Harry Kane,England,6
+WC_2022,2022,Qatar,Kylian Mbappé,France,8
+WC_2026,2026,Canada - Mexico - United States,Kylian Mbappé,France,10
