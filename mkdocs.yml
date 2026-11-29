@@ -1,0 +1,21 @@
+site_name: FIFA World Cup Top Scorers
+site_description: A curated dataset of 32 records of leading goalscorers by FIFA World Cup edition, from 1930 to 2026.
+site_author: Renzo Caceres Rossi
+site_url: https://lightbluetitan.github.io/worldcup-top-scorers/
+repo_url: https://github.com/lightbluetitan/worldcup-top-scorers
+
+theme:
+  name: material
+  language: en
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  palette:
+    scheme: default
+    primary: indigo
+    accent: amber
+
+nav:
+  - Home: index.md
+  - Methodology: methodology.md
+  - Sources: sources.md
+  - Limitations: limitations.md
